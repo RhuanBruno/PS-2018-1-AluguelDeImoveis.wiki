@@ -1,0 +1,6 @@
+## Aluguel de imóveis - Descrição
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aluguel de casas e apartamentos, relação entre proprietário e inquilino. Anúncios sobre os imóveis são colocados pelos proprietários e podem ficar à disposição de uma corretora ou não. No caso do imóvel em que a corretora é a responsável, a negociação é feita entre o inquilino e a corretora. Caso não tenha uma corretora mediando o aluguel, a negociação é feita entre o inquilino e o proprietário, necessitando da corretora apenas na documentação do contrato de aluguel. Os interessados buscam os anúncios no sistema, se comunica com o responsável pelo imóvel através de um chat.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Documentação sobre tempo de estadia, quantidade de inquilinos( número de pessoas alocadas ) permitida no imóvel, dia de pagamento/ vencimento da mensalidade, espaço para garagem, disponibilidade de piscina ou churrasqueira para eventos festivos, regras ou restrições para eventos onde o número de pessoas ultrapasse o número dos inquilinos previsto no momento do contrato e condições para entrega do imóvel após o término do contrato. Devem ser discutidas e aprovada por ambas as partes antes do fechamento do contrato e depois repassada para a corretora através de um documento oficial.
